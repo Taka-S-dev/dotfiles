@@ -31,10 +31,10 @@ AutoHotkey v2 のスクリプト。どのアプリからでも Obsidian を呼�
    #Include "C:\path\to\dotfiles\ahk\obsidian.ahk"
    ```
 
-3. メインのスクリプトの末尾に 1 行足す。`*i` は、ファイルがなければ黙って飛ばす指定
+3. メインのスクリプトの末尾に 1 行足す。`*i` は、ファイルがなければ黙って飛ばす指定。`*i` のときはパスを引用符で囲まない（囲むとファイルが見つからず、黙って飛ばされる）
 
    ```ahk
-   #Include *i "local\local.ahk"
+   #Include *i local\local.ahk
    ```
 
 4. 足した 1 行を Git に見せないようにする
