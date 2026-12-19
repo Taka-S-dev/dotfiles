@@ -6,8 +6,8 @@
 
 AutoHotkey v2 のスクリプト。どのアプリからでも Obsidian を呼び出す。
 
-- Ctrl+Alt+O：リンクの検索窓を開く（`obsidian://path-links-find`）
-- Ctrl+Alt+N：Obsidian のノート検索（Ctrl+O）を開く
+- Ctrl+Alt+O：リンクの検索窓を開く（`obsidian://path-links-find`）。Obsidian が起動していなければ起動する
+- Ctrl+Alt+N：Obsidian のノート検索（Ctrl+O）を開く。Obsidian が起動していなければ何もしない
 
 ### 新しい PC で使う
 
