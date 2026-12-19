@@ -1,9 +1,11 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 
-; Which vault to open, from local.ini next to this script (see local.example.ini).
-; Left empty, Obsidian picks the vault.
-VAULT := IniRead(A_ScriptDir "\local.ini", "obsidian", "vault", "")
+; Which vault to open, from local.ini next to this file (see local.example.ini).
+; Left empty, Obsidian picks the vault. A_LineFile, not A_ScriptDir, so it still finds the file
+; when another script includes this one.
+SplitPath A_LineFile, , &OBSIDIAN_AHK_DIR
+VAULT := IniRead(OBSIDIAN_AHK_DIR "\local.ini", "obsidian", "vault", "")
 
 ; Windows may refuse to let Obsidian bring itself to the front and only flash its taskbar
 ; button, so bring it forward here first. Returns false when Obsidian is not running.
