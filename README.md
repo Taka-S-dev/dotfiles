@@ -14,7 +14,7 @@ AutoHotkey v2 のスクリプト。どのアプリからでも Obsidian を呼�
 1. `ahk/local.example.ini` を `ahk/local.ini` にコピーし、`vault=` に Vault の名前を書く（空なら Obsidian が選ぶ）
 2. 起動のしかたを下の 2 つから選ぶ
 
-`local.ini` は PC ごとの値なので Git に入れない。
+`local.ini` は PC ごとの値なので Git に入れない。この PC での実際の場所や決まりは `SETUP.local.md` などの `*.local.md` に書く（これも Git に入れない）。
 
 #### 単体で起動する
 

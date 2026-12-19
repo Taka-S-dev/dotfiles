@@ -1,2 +1,4 @@
 # Settings for this PC only
 local.ini
+# Notes about this PC only (real paths, which repositories are involved)
+*.local.md
